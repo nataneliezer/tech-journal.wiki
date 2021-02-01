@@ -1,3 +1,7 @@
 # Natan's Tech Journal
-## Course Journal
-### SYS-140-03
+## Course Journals
+*[[SYS-140-03]]
+*[[NET-150-02]]
+
+***
+
