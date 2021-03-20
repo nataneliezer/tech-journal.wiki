@@ -1,1 +1,2 @@
 # Summary
+In this lab we put our subnetting skills into practice by subnetting a network. We were given a network and the task to divide it into 4 subnets for each part of the organization. First we assigned the default gateways to the router. We assigned each default gateway as the first available host address of the subnet. Then after that we assigned IP address to each of the PCs. From there we repeated that process 4 times for each subnet.
