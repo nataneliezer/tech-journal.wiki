@@ -1,0 +1,2 @@
+#Summary
+In this lab we learned the different steps a packet goes through before it reaches a destination. We learned this using primarily the ip route command. We used the ip route to ping different networks across the globe. 
