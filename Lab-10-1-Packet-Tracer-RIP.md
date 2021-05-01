@@ -1,5 +1,5 @@
 # Summary
-
+In this lab we learned how to set up rip routing in packet tracer. This is much easier and faster than static routing which we had been doing prior. We did this by opening the commands on the router and inputing the following commands. 
 ## How do you enable RIPv2 on a router?
 In order to enable RIP v2 routing on a router you have to enter config mode. From there you type the commands
 router rip
