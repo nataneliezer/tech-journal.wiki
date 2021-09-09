@@ -1,1 +1,2 @@
 ### Lab Overview
+In this lab we learned how to use the PfSense, and vSphere to use our virtual machines. Pfsense is used to provide routing services between LAN and WAN on VSphere. To configure the network adapter to each vm right click on the vm and go to the settings. In virtual Hardware most vms will have one network adapter. In this case connect it to the LAN. If it has two one should be the LAN and one should be the WAN. This is essentially cabling the firewall and the network adapters together. 
