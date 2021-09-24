@@ -8,7 +8,7 @@ passwd "username" - adds password to the user
 
 usermod - used to modify permissions for a certain user
 
-man "command" gives list of settings and describes uses of a commnad
+man "command" - gives list of settings and describes uses of a commnad
 
 cd - used to navigate the linux terminal
 
