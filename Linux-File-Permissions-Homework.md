@@ -1,0 +1,1 @@
+Deliverable 2.  Provide a link to your tech-journal entry on linux file permissions.  You should describe how to create groups, add group members and adjust the rwx directory and file permission for user, groups and other so that you can use this as a resource when required to do so again.
