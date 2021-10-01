@@ -1,1 +1,7 @@
-Deliverable 2.  Provide a link to your tech-journal entry on linux file permissions.  You should describe how to create groups, add group members and adjust the rwx directory and file permission for user, groups and other so that you can use this as a resource when required to do so again.
+Linux File Permissions/Command Cheat Sheet
+
+useradd (username)- creates new user
+psswd (user) - creates password for user
+usermod - modifies user profile and permissions
+chmod - changes permissions to read write and execute a directory or file
+chgrp - changes group associated with file
