@@ -1,0 +1,1 @@
+This Tech journal will be a detailed plan of how to rebuild our virtual environment from scratch.
