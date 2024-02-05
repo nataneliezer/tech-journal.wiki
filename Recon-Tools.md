@@ -11,3 +11,10 @@ Here are some links to tutorials on how to use TheHarvester with Kali
 https://www.hacking-tutorial.com/tips-and-trick/information-gathering-using-theharvester-in-kali-linux/  
 https://www.kali.org/tools/theharvester/  
 https://www.hackingloops.com/theharvester/  
+
+##Nmap
+Nmap is a port scanning and host discovery tool. It is very powerful and can derive OS information in addition to identifying hosts that are up and ports that could be open. This is more powerful than just a ping as it will use other methods like TCP to determine if a port is open. The link to the documentation for this tool can be found [here](https://nmap.org/book/man.html)  
+A quick guide to usage and some key flag details can be found here: [[Nmap cheat sheet]]  
+https://www.redhat.com/sysadmin/quick-nmap-inventory  
+https://www.techtarget.com/searchnetworking/tip/How-to-use-Nmap-to-scan-a-network-for-documentation  
+https://www.blumira.com/using-nmap/  
