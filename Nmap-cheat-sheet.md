@@ -8,7 +8,7 @@ sudo nmap 192.168.1.1-255
 This will scan a range of hosts against a default list of ports to determine which are alive and determine what common ports are open
 
 ### Nmap port scan
-
+sudo nmap 
 ### Nmap port range scan
 
 
